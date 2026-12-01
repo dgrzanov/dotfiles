@@ -38,7 +38,7 @@ require("lazy").setup({
     },
   } },
   { "mfussenegger/nvim-lint", config = function() require "user.lint" end },
-  { "sphamba/smear-cursor.nvim", opts = { smear_in_insert_mode = false } },
+  { "sphamba/smear-cursor.nvim", opts = { smear_insert_mode = false } },
 }, {
   -- Separate from any previous LazyVim installation on this machine.
   root = vim.fn.stdpath("data") .. "/lazy-user",
