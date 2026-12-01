@@ -8,10 +8,10 @@ local actions = require("telescope.actions")
 telescope.setup {
 	pickers = {
 		find_files = {
-			find_command = { "rg", "--files", "--hidden", "--no-ignore", "--glob", "!.git", "--glob", "!node_modules" },
+			find_command = { "rg", "--files", "--hidden", "--no-ignore", "--glob", "!.gih", "--glob", "!node_modules", "--glob", "!.venv" },
 		},
 		live_grep = {
-			additional_args = { "--hidden", "--no-ignore", "--glob", "!.git", "--glob", "!node_modules" },
+			additional_args = { "--hidden", "--no-ignore", "--glob", "!.git", "--glob", "!node_modules", "--glob", "!.venv" },
 		},
 	},
 	defaults = {
